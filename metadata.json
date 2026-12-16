@@ -1,0 +1,6 @@
+{
+  "name": "VoiceCall Automation",
+  "description": "AI-powered outbound calling platform with configurable n8n webhook automation and Exotel calling workflow integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
